@@ -31,9 +31,6 @@ export default function Hero() {
               <Button variant="primary" href={hero.primaryCtaHref}>
                 {hero.primaryCtaText}
               </Button>
-              <Button variant="outline" href="#fare">
-                Check your fare
-              </Button>
             </div>
             <p className="mt-7 text-[14px] sm:text-[15px] leading-relaxed text-ink">
               {site.serviceArea}

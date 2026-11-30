@@ -29,9 +29,7 @@ export default function Header({ theme }: HeaderProps) {
   const panelRef = useRef<HTMLDivElement>(null);
   void theme;
 
-  const ctaHref =
-    contentData.navigation?.ctaButton?.href ||
-    "https://wa.me/6285857883906?text=Hello%20The%20PawCab!%20I%20would%20like%20to%20book%20a%20ride%20for%20my%20pet.";
+  const ctaHref = contentData.navigation?.ctaButton?.href || "/#fare";
 
   // Escape dismisses the menu and focus returns to the trigger (R-32).
   useEffect(() => {
@@ -81,8 +79,6 @@ export default function Header({ theme }: HeaderProps) {
         <div className="flex items-center gap-3">
           <a
             href={ctaHref}
-            target="_blank"
-            rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center min-h-[44px] rounded-full bg-accent text-navy font-medium text-[15px] px-5 py-2.5 border-2 border-accent hover:bg-accent-hover hover:border-accent-hover transition-colors duration-200"
           >
             Book a ride
@@ -114,8 +110,7 @@ export default function Header({ theme }: HeaderProps) {
           <nav aria-label="Mobile" className="flex flex-col p-3">
             <a
               href={ctaHref}
-              target="_blank"
-              rel="noopener noreferrer"
+              onClick={() => setMenuOpen(false)}
               className="mb-2 inline-flex items-center justify-center rounded-full bg-accent text-navy font-medium px-5 py-3.5 min-h-[48px] text-[15px] border-2 border-line"
             >
               Book a ride

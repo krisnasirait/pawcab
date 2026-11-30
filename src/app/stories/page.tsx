@@ -103,15 +103,13 @@ export default function StoriesPage() {
 
               {/* CTA Buttons */}
               <div className="flex flex-wrap items-center gap-4">
-                <a
-                  href={`https://wa.me/${contentData.site?.whatsapp || "6285857883906"}?text=Hi%20PawCab,%20I'd%20like%20to%20book%20a%20ride%20for%20my%20pet.`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/#fare"
                   className="inline-flex items-center gap-3 bg-navy text-white px-8 py-4 rounded-full font-medium text-sm hover:bg-midnight transition-colors duration-200 group"
                 >
                   Book a Journey
                   <PiArrowRight className="text-base group-hover:translate-x-1 transition-transform duration-200 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0" />
-                </a>
+                </Link>
 
                 <a
                   href="#featured-story"
@@ -219,14 +217,12 @@ export default function StoriesPage() {
                   <span className="text-[0.7rem] font-semibold text-ink">
                     Full Private Service
                   </span>
-                  <a
-                    href={`https://wa.me/${contentData.site?.whatsapp || "6285857883906"}?text=Hi%20PawCab,%20I%20read%20Luna's%20story%20and%20would%20like%20to%20book%20a%20similar%20trip.`}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link
+                    href="/#fare"
                     className="inline-flex items-center gap-1.5 text-xs font-medium text-midnight hover:text-pawcab-navy transition-colors"
                   >
                     Book a Similar Ride <PiArrowRight />
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

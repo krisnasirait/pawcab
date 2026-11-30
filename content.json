@@ -44,7 +44,7 @@
     ],
     "ctaButton": {
       "label": "Book a Ride",
-      "href": "https://wa.me/6285857883906?text=Hello%20The%20PawCab!%20I%20would%20like%20to%20book%20a%20ride%20for%20my%20pet."
+      "href": "/#fare"
     }
   },
   "home": {
@@ -55,7 +55,7 @@
       "title3Accent": "Together",
       "description": "A private, air-conditioned SUV with a trained handler, anywhere in Bali. You can ride along.",
       "primaryCtaText": "Book a Ride",
-      "primaryCtaHref": "https://wa.me/6285857883906?text=Hello%20The%20PawCab!%20I%20would%20like%20to%20book%20a%20ride%20for%20my%20pet.",
+      "primaryCtaHref": "#fare",
       "secondaryCtaText": "Our Services",
       "secondaryCtaHref": "/#services",
       "bgImage": "/images/hero-ride.jpeg",
